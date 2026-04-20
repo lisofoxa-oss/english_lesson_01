@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>English Journal · Festivals & Greetings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Caveat:wght@400;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper:      #f4ead5;
+    --paper-2:    #ecdfc3;
+    --paper-edge: #d9c9a4;
+    --ink:        #2b1810;
+    --ink-soft:   #5a4636;
+    --rose:       #c85250;
+    --rose-deep:  #9e3d3b;
+    --teal:       #3a7d7d;
+    --teal-deep:  #2a5c5c;
+    --gold:       #d4a017;
+    --green:      #5b8c3d;
+    --sage:       #c7d4b3;
+    --red:        #c0392b;
+    --blush:      #f2d9d2;
+    --shadow-warm: 0 14px 34px -18px rgba(80, 40, 20, 0.35);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+  html, body { overscroll-behavior-y: none; }
+
+  body {
+    font-family: "Lora", Georgia, serif;
+    color: var(--ink);
+    background: var(--paper);
+    background-image:
+      radial-gradient(ellipse at 20% 10%, rgba(200, 82, 80, 0.08), transparent 50%),
+      radial-gradient(ellipse at 80% 90%, rgba(58, 125, 125, 0.08), transparent 50%),
+      repeating-linear-gradient(
+        37deg,
+        transparent 0 3px,
+        rgba(120, 80, 40, 0.02) 3px 4px
+      ),
+      linear-gradient(180deg, var(--paper) 0%, var(--paper-2) 100%);
+    line-height: 1.55;
+    min-height: 100vh;
+    padding: 20px 18px 100px;
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  /* Paper grain overlay */
+  body::before {
+    content: "";
+    position: fixed; inset: 0;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.3  0 0 0 0 0.2  0 0 0 0 0.1  0 0 0 0.08 0'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>");
+    opacity: 0.5;
+    mix-blend-mode: multiply;
+    z-index: 1;
+  }
+  body > * { position: relative; z-index: 2; }
+
+  /* ---------- HEADER ---------- */
+
+  .journal-header {
+    text-align: center;
+    padding: 14px 0 18px;
+    border-bottom: 1px dashed var(--paper-edge);
+    margin-bottom: 26px;
+    position: relative;
+  }
+
+  .date-stamp {
+    display: inline-block;
+    font-family: "Caveat", cursive;
+    font-size: 17px;
+    color: var(--teal-deep);
+    border: 1.5px solid var(--teal-deep);
+    padding: 3px 14px;
+    border-radius: 999px;
+    transform: rotate(-2deg);
+    letter-spacing: 1px;
+    opacity: 0.85;
+    margin-bottom: 10px;
+  }
+
+  .journal-header h1 {
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    font-size: clamp(38px, 9vw, 54px);
+    letter-spacing: -1.5px;
+    line-height: 1;
+    color: var(--ink);
+    font-variation-settings: "opsz" 144;
+  }
+
+  .journal-header h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--rose);
+  }
+
+  .journal-header .subtitle {
+    font-family: "Caveat", cursive;
+    font-size: 22px;
+    color: var(--ink-soft);
+    margin-top: 6px;
+    transform: rotate(-0.5deg);
+  }
+
+  .for-alisa {
+    font-family: "Caveat", cursive;
+    color: var(--rose);
+    font-size: 18px;
+    margin-top: 4px;
+  }
+
+  /* Progress */
+
+  .progress {
+    margin: 18px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    max-width: 420px;
+  }
+  .progress .dot {
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 1.5px solid var(--paper-edge);
+    background: transparent;
+    transition: all 0.35s ease;
+  }
+  .progress .dot.filled {
+    background: var(--rose);
+    border-color: var(--rose-deep);
+    transform: scale(1.15);
+    box-shadow: 0 0 0 3px rgba(200, 82, 80, 0.15);
+  }
+
+  .progress-label {
+    text-align: center;
+    font-family: "Caveat", cursive;
+    font-size: 18px;
+    color: var(--ink-soft);
+    margin-top: 8px;
+  }
+
+  /* ---------- NAV STRIP ---------- */
+
+  .nav-strip {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 8px 2px 10px;
+    margin: 18px -18px 28px;
+    padding-left: 18px;
+    padding-right: 18px;
+    scrollbar-width: none;
+    border-top: 1px dashed var(--paper-edge);
+    border-bottom: 1px dashed var(--paper-edge);
+  }
+  .nav-strip::-webkit-scrollbar { display: none; }
+
+  .nav-strip a {
+    flex-shrink: 0;
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-decoration: none;
+    padding: 8px 14px;
+    border: 1px solid var(--paper-edge);
+    border-radius: 2px;
+    background: rgba(255,255,255,0.3);
+    transition: all 0.2s;
+  }
+  .nav-strip a:hover, .nav-strip a:active {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+
+  /* ---------- SECTIONS / POSTCARDS ---------- */
+
+  .postcard {
+    background: #fffaed;
+    border: 1px solid var(--paper-edge);
+    border-radius: 3px;
+    padding: 24px 20px 28px;
+    margin-bottom: 34px;
+    box-shadow: var(--shadow-warm);
+    position: relative;
+  }
+
+  .postcard::before {
+    content: "";
+    position: absolute;
+    top: -10px; left: 50%;
+    transform: translateX(-50%) rotate(-4deg);
+    width: 60px; height: 18px;
+    background: repeating-linear-gradient(
+      90deg,
+      rgba(212, 160, 23, 0.35) 0 6px,
+      rgba(212, 160, 23, 0.5) 6px 10px
+    );
+    border: 0.5px solid rgba(212, 160, 23, 0.4);
+    border-radius: 1px;
+    z-index: 3;
+  }
+
+  .postcard-title {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-top: 8px;
+  }
+
+  .postmark {
+    display: inline-block;
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--rose);
+    border: 2px solid var(--rose);
+    border-radius: 999px;
+    padding: 4px 14px;
+    transform: rotate(-3deg);
+    margin-bottom: 10px;
+  }
+
+  .postcard-title h2 {
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+    font-style: italic;
+    font-size: clamp(26px, 6vw, 34px);
+    color: var(--ink);
+    letter-spacing: -0.5px;
+    line-height: 1.1;
+  }
+
+  /* ---------- READING TEXTS ---------- */
+
+  .festival {
+    padding: 18px 0;
+    border-bottom: 1px dashed var(--paper-edge);
+  }
+  .festival:last-child { border-bottom: none; }
+
+  .festival-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .flag-stamp {
+    font-size: 28px;
+    width: 52px; height: 52px;
+    display: flex; align-items: center; justify-content: center;
+    background: #fff;
+    border: 2px dashed var(--paper-edge);
+    border-radius: 6px;
+    flex-shrink: 0;
+    transform: rotate(-3deg);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  }
+  .festival:nth-child(even) .flag-stamp { transform: rotate(3deg); }
+
+  .festival-header h3 {
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+
+  .festival-header .location {
+    font-family: "Caveat", cursive;
+    color: var(--teal-deep);
+    font-size: 17px;
+    font-weight: 600;
+  }
+
+  .festival-text {
+    font-size: 15.5px;
+    color: var(--ink-soft);
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  .festival-text b {
+    color: var(--rose-deep);
+    font-weight: 600;
+    background: linear-gradient(transparent 65%, rgba(212, 160, 23, 0.25) 65%);
+    padding: 0 2px;
+  }
+
+  /* ---------- TASK 2 ---------- */
+
+  .question {
+    background: var(--paper);
+    border: 1px solid var(--paper-edge);
+    border-radius: 2px;
+    padding: 18px 16px;
+    margin-bottom: 18px;
+    position: relative;
+  }
+
+  .q-number {
+    position: absolute;
+    top: -12px; left: 14px;
+    background: var(--ink);
+    color: var(--paper);
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    font-size: 12px;
+    padding: 3px 10px;
+    letter-spacing: 2px;
+    border-radius: 1px;
+  }
+
+  .q-text {
+    font-family: "Fraunces", serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 14px;
+    margin-top: 4px;
+    line-height: 1.4;
+  }
+
+  .options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .option {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 10px 12px;
+    background: #fffaed;
+    border: 1px solid var(--paper-edge);
+    border-radius: 2px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--ink);
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: "Lora", serif;
+  }
+
+  .option:hover:not(:disabled) {
+    background: #fff;
+    border-color: var(--ink-soft);
+    transform: translateX(2px);
+  }
+
+  .option:disabled {
+    cursor: default;
+    opacity: 0.7;
+  }
+
+  .option .letter {
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    color: var(--rose);
+    flex-shrink: 0;
+    font-size: 15px;
+    width: 18px;
+  }
+
+  .option.correct {
+    background: #e8f0da;
+    border-color: var(--green);
+    opacity: 1;
+  }
+  .option.correct .letter { color: var(--green); }
+  .option.correct::after {
+    content: "✓";
+    margin-left: auto;
+    color: var(--green);
+    font-weight: 800;
+    font-size: 18px;
+  }
+
+  .option.wrong {
+    background: #f6dedb;
+    border-color: var(--red);
+    opacity: 1;
+  }
+  .option.wrong .letter { color: var(--red); }
+  .option.wrong::after {
+    content: "✗";
+    margin-left: auto;
+    color: var(--red);
+    font-weight: 800;
+    font-size: 18px;
+  }
+
+  .feedback {
+    margin-top: 14px;
+    padding: 12px 14px;
+    background: #fffaed;
+    border-left: 3px solid var(--teal);
+    font-size: 14px;
+    color: var(--ink-soft);
+    display: none;
+    animation: slideIn 0.4s ease;
+  }
+  .feedback.show { display: block; }
+  .feedback strong {
+    font-family: "Fraunces", serif;
+    color: var(--teal-deep);
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+  }
+  .feedback em {
+    font-style: italic;
+    color: var(--rose-deep);
+  }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(-6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ---------- TASK 3 — WORD BANK ---------- */
+
+  .hint-line {
+    font-family: "Caveat", cursive;
+    font-size: 18px;
+    color: var(--ink-soft);
+    text-align: center;
+    margin-bottom: 14px;
+  }
+
+  .word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+    padding: 14px;
+    margin-bottom: 22px;
+    background: var(--paper);
+    border: 1.5px dashed var(--paper-edge);
+    border-radius: 3px;
+    min-height: 68px;
+    align-items: center;
+  }
+
+  .word-chip {
+    font-family: "Fraunces", serif;
+    font-size: 17px;
+    font-weight: 500;
+    padding: 6px 14px;
+    background: #fff;
+    border: 1px solid var(--paper-edge);
+    border-radius: 999px;
+    color: var(--ink);
+    cursor: pointer;
+    transition: all 0.2s;
+    font-style: italic;
+  }
+  .word-chip:hover:not(:disabled) {
+    border-color: var(--rose);
+    color: var(--rose);
+    transform: translateY(-1px);
+  }
+  .word-chip.selected {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+  .word-chip.used {
+    opacity: 0.25;
+    pointer-events: none;
+    text-decoration: line-through;
+  }
+
+  .sentences {
+    list-style: none;
+    counter-reset: s-counter;
+  }
+
+  .sentence {
+    counter-increment: s-counter;
+    padding: 14px 0 14px 34px;
+    border-bottom: 1px dashed var(--paper-edge);
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink);
+    position: relative;
+  }
+  .sentence:last-child { border-bottom: none; }
+
+  .sentence::before {
+    content: counter(s-counter);
+    position: absolute;
+    left: 0; top: 14px;
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    font-style: italic;
+    color: var(--rose);
+    font-size: 20px;
+    width: 24px;
+  }
+
+  .blank {
+    display: inline-block;
+    min-width: 90px;
+    padding: 2px 10px;
+    margin: 0 2px;
+    border-bottom: 2px solid var(--ink);
+    cursor: pointer;
+    text-align: center;
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-weight: 600;
+    color: var(--rose-deep);
+    transition: all 0.2s;
+    vertical-align: baseline;
+  }
+  .blank:empty::before {
+    content: "______";
+    color: var(--paper-edge);
+    font-style: normal;
+    font-weight: 400;
+  }
+  .blank.active {
+    background: rgba(212, 160, 23, 0.2);
+    border-bottom-color: var(--gold);
+  }
+  .blank.correct {
+    background: #e8f0da;
+    border-bottom-color: var(--green);
+    color: var(--green);
+  }
+  .blank.wrong {
+    background: #f6dedb;
+    border-bottom-color: var(--red);
+    color: var(--red);
+    animation: shake 0.4s ease;
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+  }
+
+  /* ---------- TASK 5 — MATCHING ---------- */
+
+  .match-hint {
+    font-family: "Caveat", cursive;
+    font-size: 18px;
+    color: var(--ink-soft);
+    text-align: center;
+    margin-bottom: 18px;
+  }
+
+  .match-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  .match-col-title {
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    text-align: center;
+    padding-bottom: 8px;
+    border-bottom: 1px dashed var(--paper-edge);
+    margin-bottom: 10px;
+  }
+
+  .match-col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .match-card {
+    padding: 10px 12px;
+    background: #fffaed;
+    border: 1px solid var(--paper-edge);
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.3;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    min-height: 58px;
+  }
+
+  .match-card:hover:not(.matched) {
+    border-color: var(--ink-soft);
+    background: #fff;
+    transform: translateY(-1px);
+  }
+
+  .match-card .mlabel {
+    font-family: "Fraunces", serif;
+    font-weight: 800;
+    color: var(--rose);
+    flex-shrink: 0;
+    width: 18px;
+  }
+
+  .match-card.selected {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  .match-card.selected .mlabel { color: var(--gold); }
+
+  .match-card.matched {
+    cursor: default;
+    pointer-events: none;
+  }
+
+  .match-card.shake { animation: shake 0.4s ease; }
+
+  /* Match pair colors - 8 pairs, subtle pastels */
+  .pair-1.matched { background: #f6e0dd !important; border-color: #c85250 !important; }
+  .pair-2.matched { background: #e8ecd4 !important; border-color: #8aa868 !important; }
+  .pair-3.matched { background: #dce8e8 !important; border-color: #3a7d7d !important; }
+  .pair-4.matched { background: #f4e4c8 !important; border-color: #d4a017 !important; }
+  .pair-5.matched { background: #e4dced !important; border-color: #8267a8 !important; }
+  .pair-6.matched { background: #f9dfd1 !important; border-color: #d4783a !important; }
+  .pair-7.matched { background: #e1e5e7 !important; border-color: #5a7080 !important; }
+  .pair-8.matched { background: #f2d5e0 !important; border-color: #b5548a !important; }
+
+  .match-card.matched .mlabel {
+    color: inherit;
+  }
+  .match-card.matched::after {
+    content: "✓";
+    margin-left: auto;
+    font-weight: 800;
+    opacity: 0.6;
+  }
+
+  /* ---------- CELEBRATIONS ---------- */
+
+  .celebration {
+    display: none;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+    background: var(--paper);
+    border: 2px dashed var(--rose);
+    border-radius: 3px;
+    animation: popIn 0.5s ease;
+  }
+  .celebration.show { display: block; }
+  .celebration h4 {
+    font-family: "Fraunces", serif;
+    font-style: italic;
+    font-size: 26px;
+    color: var(--rose);
+    margin-bottom: 6px;
+  }
+  .celebration p {
+    font-family: "Caveat", cursive;
+    font-size: 20px;
+    color: var(--ink-soft);
+  }
+
+  @keyframes popIn {
+    from { transform: scale(0.9); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+
+  /* ---------- FOOTER ---------- */
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-family: "Caveat", cursive;
+    font-size: 22px;
+    color: var(--rose);
+  }
+
+  footer .heart {
+    display: inline-block;
+    color: var(--rose);
+    animation: beat 1.5s ease-in-out infinite;
+  }
+
+  @keyframes beat {
+    0%, 100% { transform: scale(1); }
+    30% { transform: scale(1.25); }
+    60% { transform: scale(0.95); }
+  }
+
+  /* ---------- UTILITY ---------- */
+
+  .answer-key {
+    margin-top: 16px;
+    text-align: center;
+  }
+  .toggle-btn {
+    font-family: "Caveat", cursive;
+    font-size: 18px;
+    color: var(--teal-deep);
+    background: transparent;
+    border: 1px dashed var(--teal-deep);
+    padding: 4px 16px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .toggle-btn:hover {
+    background: var(--teal-deep);
+    color: var(--paper);
+  }
+
+  .reset-link {
+    display: inline-block;
+    margin-top: 10px;
+    font-family: "Caveat", cursive;
+    font-size: 16px;
+    color: var(--ink-soft);
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-decoration: underline wavy var(--paper-edge);
+  }
+  .reset-link:hover { color: var(--rose); }
+
+  /* Tiny details */
+  .tiny-note {
+    font-family: "Caveat", cursive;
+    font-size: 15px;
+    color: var(--teal-deep);
+    font-style: italic;
+    display: block;
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+
+<header class="journal-header">
+  <div class="date-stamp">20 · IV · MMXXVI</div>
+  <h1>English <em>Journal</em></h1>
+  <p class="subtitle">festivals around the world & holiday wishes</p>
+  <p class="for-alisa">— for Alisa ✿</p>
+
+  <div class="progress" id="progress"></div>
+  <p class="progress-label"><span id="score">0</span> of 16 collected</p>
+</header>
+
+<nav class="nav-strip">
+  <a href="#reading">Reading</a>
+  <a href="#task2">Task 2 · Comprehension</a>
+  <a href="#task3">Task 3 · Vocabulary</a>
+  <a href="#task5">Task 5 · Greetings</a>
+</nav>
+
+<!-- ═══════ READING ═══════ -->
+
+<section id="reading" class="postcard">
+  <div class="postcard-title">
+    <span class="postmark">READING · FIRST</span>
+    <h2>Three Festivals</h2>
+  </div>
+
+  <p class="hint-line">Read carefully — you'll need this for Task 2 ✎</p>
+
+  <article class="festival">
+    <div class="festival-header">
+      <div class="flag-stamp">🇧🇬</div>
+      <div>
+        <h3>The International Folklore Festival</h3>
+        <p class="location">Burgas · Bulgaria</p>
+      </div>
+    </div>
+    <p class="festival-text">
+      Every year in August, the city of Burgas comes <b>alive</b> during the International Folklore Festival. This is the oldest festival of its kind in Bulgaria, dating back to 1965 and it lasts for five amazing days. It is also an internationally recognised event that attracts folk art enthusiasts from all around the world. At the festival, people come together to celebrate, promote and <b>preserve</b> their traditions and culture, through a range of activities from traditional dances and songs to demonstrations of folk crafts, workshops and bazaars. With thousands of participants, this festival is a must for anyone who wants to <b>learn about Bulgarian folk tradition and culture</b>.
+    </p>
+  </article>
+
+  <article class="festival">
+    <div class="festival-header">
+      <div class="flag-stamp">🇦🇺</div>
+      <div>
+        <h3>Tjungu Festival</h3>
+        <p class="location">Uluru · Australia</p>
+      </div>
+    </div>
+    <p class="festival-text">
+      In April, the <b>spiritual</b> heart of Australia, Uluru, welcomes visitors to the Tjungu festival (pronounced tjoo-ngoo). This festival started in 2014, and is now regarded as one of the most successful events in Australia. It is a celebration of Australia's <b>indigenous</b> culture and traditions over four fun-filled days. It boasts a great line-up of traditional musicians and bands, interactive markets showcasing aboriginal artwork, a film festival celebrating young, promising talents in the community and an extraordinary fashion parade. Besides these, visitors have the opportunity to sample <b>traditional bush food, which is food from plants and animals that are only found in Australia</b> and experience outdoor desert dining under the stars. This festival is a great way to experience the indigenous culture of this amazing country!
+    </p>
+  </article>
+
+  <article class="festival">
+    <div class="festival-header">
+      <div class="flag-stamp">🇮🇪</div>
+      <div>
+        <h3>St Patrick's Day</h3>
+        <p class="location">Ireland</p>
+      </div>
+    </div>
+    <p class="festival-text">
+      St Patrick's Day is on 17th March every year. Initially, this day was celebrated to remember St Patrick who is the patron saint of Ireland. Some people believe that he drove all the snakes out of the country which is why today there are no snakes in Ireland. Nowadays though, St Patrick's Day has <b>evolved</b> into a celebration of Irish culture, language and arts. <b>There are lots of things to see and do on this day</b>: parades and street performances, firework displays and live musical acts playing traditional Irish music. People also make an effort to wear green clothes and hats with some people painting shamrocks onto their faces. St Patrick's Day is an amazing celebration of everything Irish!
+    </p>
+  </article>
+
+  <p class="tiny-note" style="text-align:center; margin-top:14px;">✎ highlighted words will help with the tasks below</p>
+</section>
+
+<!-- ═══════ TASK 2 ═══════ -->
+
+<section id="task2" class="postcard">
+  <div class="postcard-title">
+    <span class="postmark">TASK II · COMPREHENSION</span>
+    <h2>Choose the correct answer</h2>
+  </div>
+
+  <div class="question" data-correct="C">
+    <div class="q-number">01</div>
+    <p class="q-text">The festival in Burgas is only for those …</p>
+    <div class="options">
+      <button class="option" data-letter="A"><span class="letter">A</span>interested in traditional dances.</button>
+      <button class="option" data-letter="B"><span class="letter">B</span>who are familiar with folklore traditions.</button>
+      <button class="option" data-letter="C"><span class="letter">C</span>who want to find out more about folklore traditions.</button>
+      <button class="option" data-letter="D"><span class="letter">D</span>who want to experience the Bulgarian everyday life.</button>
+    </div>
+    <div class="feedback"></div>
+  </div>
+
+  <div class="question" data-correct="A">
+    <div class="q-number">02</div>
+    <p class="q-text">At the Tjungu festival, people can …</p>
+    <div class="options">
+      <button class="option" data-letter="A"><span class="letter">A</span>try food which only grows in Australia.</button>
+      <button class="option" data-letter="B"><span class="letter">B</span>see the sights of Uluru.</button>
+      <button class="option" data-letter="C"><span class="letter">C</span>create aboriginal artwork.</button>
+      <button class="option" data-letter="D"><span class="letter">D</span>watch the latest films.</button>
+    </div>
+    <div class="feedback"></div>
+  </div>
+
+  <div class="question" data-correct="D">
+    <div class="q-number">03</div>
+    <p class="q-text">On St Patrick's Day, people …</p>
+    <div class="options">
+      <button class="option" data-letter="A"><span class="letter">A</span>must all wear green.</button>
+      <button class="option" data-letter="B"><span class="letter">B</span>celebrate St. Patrick.</button>
+      <button class="option" data-letter="C"><span class="letter">C</span>must participate in parades.</button>
+      <button class="option" data-letter="D"><span class="letter">D</span>take part in various activities.</button>
+    </div>
+    <div class="feedback"></div>
+  </div>
+</section>
+
+<!-- ═══════ TASK 3 ═══════ -->
+
+<section id="task3" class="postcard">
+  <div class="postcard-title">
+    <span class="postmark">TASK III · VOCABULARY</span>
+    <h2>Fill in the words</h2>
+  </div>
+
+  <p class="match-hint">tap a word, then tap a blank · tap a filled blank to return the word</p>
+
+  <div class="word-bank" id="wordBank">
+    <button class="word-chip" data-word="spiritual">spiritual</button>
+    <button class="word-chip" data-word="indigenous">indigenous</button>
+    <button class="word-chip" data-word="preserve">preserve</button>
+    <button class="word-chip" data-word="evolve">evolve</button>
+    <button class="word-chip" data-word="alive">alive</button>
+  </div>
+
+  <ol class="sentences" id="sentences">
+    <li class="sentence">
+      This is a rather small festival, but I'm certain it will
+      <span class="blank" data-answer="evolve"></span>
+      into a national celebration.
+    </li>
+    <li class="sentence">
+      Uluru is a place of great
+      <span class="blank" data-answer="spiritual"></span>
+      significance to the people of Australia.
+    </li>
+    <li class="sentence">
+      There are a lot of festivals in Australia, which promote and celebrate their
+      <span class="blank" data-answer="indigenous"></span>
+      people.
+    </li>
+    <li class="sentence">
+      The aim of this local festival is to
+      <span class="blank" data-answer="preserve"></span>
+      its traditions for future generations.
+    </li>
+    <li class="sentence">
+      The whole town comes
+      <span class="blank" data-answer="alive"></span>
+      in June, as everyone enjoys one month full of music happenings.
+    </li>
+  </ol>
+
+  <div class="answer-key">
+    <button class="reset-link" onclick="resetTask3()">↺ reset this task</button>
+  </div>
+</section>
+
+<!-- ═══════ TASK 5 ═══════ -->
+
+<section id="task5" class="postcard">
+  <div class="postcard-title">
+    <span class="postmark">TASK V · GREETINGS</span>
+    <h2>Match the wishes</h2>
+  </div>
+
+  <p class="match-hint">tap a greeting on the left, then tap its matching wish on the right</p>
+
+  <div class="match-columns">
+    <div class="match-col">
+      <div class="match-col-title">Greetings</div>
+      <div class="match-card" data-side="greet" data-id="1"><span class="mlabel">1</span>Happy May Day!</div>
+      <div class="match-card" data-side="greet" data-id="2"><span class="mlabel">2</span>Happy Easter!</div>
+      <div class="match-card" data-side="greet" data-id="3"><span class="mlabel">3</span>Happy Christmas!</div>
+      <div class="match-card" data-side="greet" data-id="4"><span class="mlabel">4</span>Happy New Year!</div>
+      <div class="match-card" data-side="greet" data-id="5"><span class="mlabel">5</span>Happy Father's Day!</div>
+      <div class="match-card" data-side="greet" data-id="6"><span class="mlabel">6</span>Happy Halloween!</div>
+      <div class="match-card" data-side="greet" data-id="7"><span class="mlabel">7</span>Happy Mother's Day!</div>
+      <div class="match-card" data-side="greet" data-id="8"><span class="mlabel">8</span>Happy Valentine's Day!</div>
+    </div>
+    <div class="match-col">
+      <div class="match-col-title">Wishes</div>
+      <div class="match-card" data-side="wish" data-id="A"><span class="mlabel">A</span>Have a merry Christmas.</div>
+      <div class="match-card" data-side="wish" data-id="B"><span class="mlabel">B</span>Everything is perfect with you in my life.</div>
+      <div class="match-card" data-side="wish" data-id="C"><span class="mlabel">C</span>Wishing you a fun day filled with magical surprises.</div>
+      <div class="match-card" data-side="wish" data-id="D"><span class="mlabel">D</span>Have a great Easter!</div>
+      <div class="match-card" data-side="wish" data-id="E"><span class="mlabel">E</span>May every day of your life be as bright as the flowers of May.</div>
+      <div class="match-card" data-side="wish" data-id="F"><span class="mlabel">F</span>You are my world, Dad.</div>
+      <div class="match-card" data-side="wish" data-id="G"><span class="mlabel">G</span>May this year bring peace and warmth to you and your family.</div>
+      <div class="match-card" data-side="wish" data-id="H"><span class="mlabel">H</span>You are the best mum ever!</div>
+    </div>
+  </div>
+
+  <div class="celebration" id="matchDone">
+    <h4>Perfectly matched! ✿</h4>
+    <p>all 8 wishes found their greetings</p>
+  </div>
+
+  <div class="answer-key">
+    <button class="reset-link" onclick="resetTask5()">↺ reset this task</button>
+  </div>
+</section>
+
+<footer>
+  made with <span class="heart">❤</span> for Alisa
+</footer>
+
+<script>
+// ═══════════════ STATE ═══════════════
+
+const TOTAL_POINTS = 16; // 3 + 5 + 8
+let score = 0;
+const scored = { t2: new Set(), t3: new Set(), t5: new Set() };
+
+function renderProgress() {
+  const el = document.getElementById('progress');
+  el.innerHTML = '';
+  for (let i = 0; i < TOTAL_POINTS; i++) {
+    const dot = document.createElement('span');
+    dot.className = 'dot' + (i < score ? ' filled' : '');
+    el.appendChild(dot);
+  }
+  document.getElementById('score').textContent = score;
+}
+
+function addPoint(task, key) {
+  if (scored[task].has(key)) return;
+  scored[task].add(key);
+  score++;
+  renderProgress();
+}
+
+renderProgress();
+
+// ═══════════════ TASK 2 — COMPREHENSION ═══════════════
+
+const explanations = {
+  1: {
+    correct: 'C',
+    text: 'The text says the festival is "<em>a must for anyone who wants to learn about Bulgarian folk tradition and culture</em>" — meaning it welcomes people who want to <em>find out more</em> about folklore.'
+  },
+  2: {
+    correct: 'A',
+    text: 'Visitors can "<em>sample traditional bush food, which is food from plants and animals that are only found in Australia</em>" — food that only grows there.'
+  },
+  3: {
+    correct: 'D',
+    text: 'The text says "<em>there are lots of things to see and do on this day</em>": parades, performances, fireworks, music — many different activities (not all obligatory).'
+  }
+};
+
+document.querySelectorAll('.question').forEach((q, idx) => {
+  const qNum = idx + 1;
+  const correct = q.dataset.correct;
+  const options = q.querySelectorAll('.option');
+  const feedback = q.querySelector('.feedback');
+
+  options.forEach(opt => {
+    opt.addEventListener('click', () => {
+      if (q.dataset.answered) return;
+      q.dataset.answered = 'yes';
+
+      const chosen = opt.dataset.letter;
+      options.forEach(o => {
+        o.disabled = true;
+        if (o.dataset.letter === correct) o.classList.add('correct');
+        else if (o.dataset.letter === chosen) o.classList.add('wrong');
+      });
+
+      const right = chosen === correct;
+      feedback.innerHTML = `<strong>${right ? '✿ Well done' : '✎ The answer is ' + correct}</strong>${explanations[qNum].text}`;
+      feedback.classList.add('show');
+
+      if (right) addPoint('t2', qNum);
+    });
+  });
+});
+
+// ═══════════════ TASK 3 — FILL IN ═══════════════
+
+let selectedWord = null;
+
+document.querySelectorAll('.word-chip').forEach(chip => {
+  chip.addEventListener('click', () => {
+    if (chip.classList.contains('used')) return;
+    if (selectedWord === chip) {
+      chip.classList.remove('selected');
+      selectedWord = null;
+      document.querySelectorAll('.blank').forEach(b => b.classList.remove('active'));
+      return;
+    }
+    document.querySelectorAll('.word-chip').forEach(c => c.classList.remove('selected'));
+    chip.classList.add('selected');
+    selectedWord = chip;
+    document.querySelectorAll('.blank').forEach(b => {
+      if (!b.textContent.trim()) b.classList.add('active');
+    });
+  });
+});
+
+document.querySelectorAll('.blank').forEach(blank => {
+  blank.addEventListener('click', () => {
+    // If blank has a word, return it to bank
+    if (blank.textContent.trim()) {
+      const currentWord = blank.textContent.trim();
+      const chip = document.querySelector(`.word-chip[data-word="${currentWord}"]`);
+      if (chip) chip.classList.remove('used');
+      blank.textContent = '';
+      blank.classList.remove('correct', 'wrong');
+      return;
+    }
+    // Otherwise, place selected word
+    if (!selectedWord) return;
+    const word = selectedWord.dataset.word;
+    blank.textContent = word;
+    selectedWord.classList.add('used');
+    selectedWord.classList.remove('selected');
+    document.querySelectorAll('.blank').forEach(b => b.classList.remove('active'));
+    selectedWord = null;
+
+    // Check correctness
+    const idx = [...document.querySelectorAll('.blank')].indexOf(blank);
+    if (blank.dataset.answer === word) {
+      blank.classList.add('correct');
+      addPoint('t3', idx);
+    } else {
+      blank.classList.add('wrong');
+    }
+  });
+});
+
+function resetTask3() {
+  document.querySelectorAll('.blank').forEach(b => {
+    b.textContent = '';
+    b.classList.remove('correct', 'wrong', 'active');
+  });
+  document.querySelectorAll('.word-chip').forEach(c => {
+    c.classList.remove('used', 'selected');
+  });
+  selectedWord = null;
+  // reset score for t3
+  const diff = scored.t3.size;
+  scored.t3.clear();
+  score -= diff;
+  renderProgress();
+}
+
+// ═══════════════ TASK 5 — MATCHING ═══════════════
+
+const correctPairs = {
+  '1': 'E', '2': 'D', '3': 'A', '4': 'G',
+  '5': 'F', '6': 'C', '7': 'H', '8': 'B'
+};
+
+let selectedGreet = null;
+let selectedWish = null;
+
+document.querySelectorAll('.match-card').forEach(card => {
+  card.addEventListener('click', () => {
+    if (card.classList.contains('matched')) return;
+
+    const side = card.dataset.side;
+    if (side === 'greet') {
+      if (selectedGreet) selectedGreet.classList.remove('selected');
+      selectedGreet = selectedGreet === card ? null : card;
+      if (selectedGreet) selectedGreet.classList.add('selected');
+    } else {
+      if (selectedWish) selectedWish.classList.remove('selected');
+      selectedWish = selectedWish === card ? null : card;
+      if (selectedWish) selectedWish.classList.add('selected');
+    }
+
+    if (selectedGreet && selectedWish) {
+      const g = selectedGreet.dataset.id;
+      const w = selectedWish.dataset.id;
+      if (correctPairs[g] === w) {
+        const pair = 'pair-' + g;
+        selectedGreet.classList.add('matched', pair);
+        selectedWish.classList.add('matched', pair);
+        selectedGreet.classList.remove('selected');
+        selectedWish.classList.remove('selected');
+        addPoint('t5', g);
+        selectedGreet = null;
+        selectedWish = null;
+
+        if (scored.t5.size === 8) {
+          document.getElementById('matchDone').classList.add('show');
+        }
+      } else {
+        selectedGreet.classList.add('shake');
+        selectedWish.classList.add('shake');
+        setTimeout(() => {
+          selectedGreet && selectedGreet.classList.remove('shake', 'selected');
+          selectedWish && selectedWish.classList.remove('shake', 'selected');
+          selectedGreet = null;
+          selectedWish = null;
+        }, 450);
+      }
+    }
+  });
+});
+
+function resetTask5() {
+  document.querySelectorAll('.match-card').forEach(c => {
+    c.className = 'match-card';
+  });
+  selectedGreet = null;
+  selectedWish = null;
+  document.getElementById('matchDone').classList.remove('show');
+  const diff = scored.t5.size;
+  scored.t5.clear();
+  score -= diff;
+  renderProgress();
+}
+
+// Smooth scroll for nav
+document.querySelectorAll('.nav-strip a').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    const target = document.querySelector(a.getAttribute('href'));
+    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+});
+</script>
+
+</body>
+</html>
